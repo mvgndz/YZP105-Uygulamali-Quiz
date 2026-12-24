@@ -57,6 +57,6 @@ Otomatik engellemeyi yalnızca çok yüksek skorlarda yapan Sistem 2 tercih edil
 
 ## Yapay Zekâ Kullanım Beyanı
 
-- **Kullanım:** Depodaki dosyaların taslakları Claude Code yapay zekâ aracıyla hazırlanmıştır. [bireysel_degerlendirme.md](bireysel_degerlendirme.md) de bu taslaklara dâhildir ve öğrenci tarafından kendi görüşlerine uygunluğu açısından gözden geçirilecektir.
+- **Kullanım:** Depodaki dosyaların taslakları Claude Code yapay zekâ aracıyla hazırlanmıştır. [bireysel_degerlendirme.md](bireysel_degerlendirme.md) de bu taslaklara dâhildir ve öğrenci tarafından kendi görüşlerine uygunluğu açısından gözden geçirilmiştir.
 - **Deneyler:** Görev 4'teki yanıtlar 24 Aralık 2026'da Claude Opus 5.6 modelinden gerçekten alınmış ve değiştirilmeden eklenmiştir. Yöntem [prompt_deneyleri.md](prompt_deneyleri.md) dosyasında açıklanmıştır.
 - **Doğrulama ve sorumluluk:** Hesaplar, dosyalar arası sayı tutarlılığı ve orijinal yanıtların çalıştırma kayıtlarıyla aynı olduğu, öğrencinin sorumluluğunda Python betikleriyle doğrulanmıştır. Teslim edilen içeriğin sorumluluğu öğrenciye aittir.
