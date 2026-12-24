@@ -12,7 +12,7 @@ Ben en çok Precision değerinin %60,00 çıkmasına şaşırdım. Accuracy %85,
 
 Ben en çok Prompt 1'in E-posta 3 (zirve daveti) için yazdığı şu cümleyi yetersiz buldum: "İlginizi çekmiyorsa spam olarak işaretleyebilirsiniz." Bir e-postanın ilgimi çekmemesi onu spam yapmaz. Herkes böyle davranırsa gerçek duyurular da spam olarak bildirilir. Zaten 32 olan yanlış pozitif sayısını düşürmek isterken bu öneri ters yönde çalışır.
 
-Prompt 2 daha düzenliydi, ancak aynı e-postaya "%55" verip bu sayıyı açıklamadı. Benim seçtiğim Sistem 2'de insan kontrolü %50'den başlıyor. Yalnızca eşiğe bakılsaydı, skorun 5 puandan biraz fazla düşmesi bu e-postayı Normal bölgesine geçirirdi. Ayrıca iki yanıt da 75 TL'nin kime ve nasıl ödeneceğinin yazmadığını fark etmedi. Prompt 3'te bu yüzden tek sayı yerine gerekçeli aralık istedim. Bu kez %45-%65 aralığı geldi ve ödeme bilgisindeki eksik de belirtildi.
+Prompt 2 daha düzenliydi, ancak aynı e-postaya "%55" verip bu sayıyı açıklamadı. Benim seçtiğim Sistem 2'de insan kontrolü %50'den başlıyor. Yalnızca eşiğe bakılsaydı, skorun 5 puandan biraz fazla düşmesi bu e-postayı Normal bölgesine geçirirdi. Ayrıca iki yanıt da 75 TL'nin kime ve nasıl ödeneceğinin yazmadığını fark etmedi. Claude Code'un bu eksiklere göre hazırladığı Prompt 3'te tek sayı yerine gerekçeli aralık istendi. Bu kez %45-%65 aralığı geldi ve ödeme bilgisindeki eksik de belirtildi.
 
 ## 3. İnsan kontrolünün gerekli olduğu bir durum belirleyiniz.
 
@@ -24,4 +24,4 @@ Görev 3'te aynı durum B (%85), C (%67) ve D (%52) için geçerli. Sistem 2'de 
 
 Ben ilk olarak otomatik engelleme eşiğini Sistem 2'deki gibi %90'a çıkarır, %50 ≤ skor < %90 aralığını insan kontrolüne ayırırdım. Çünkü toplam 44 hatanın 32'si yanlış pozitif. Örneğin TP = 48 aynı kalırken FP 32'den 16'ya inseydi, Precision 48 / 64 = %75,00 olurdu. Bu yalnızca bir örnek hesap; gerçek sonucu görmek için yeni eşiklerin aynı e-postalarda denenmesi gerekir.
 
-Bu değişikliğin kötü yanı, düşük skorlu spamların kaçabilmesi. Recall şu anda %80,00 ve 12 spam zaten gelen kutusuna ulaşıyor. Bu nedenle şifre, kimlik veya ödeme bilgisi isteyen mesajları skoru düşük olsa bile insan kontrolüne gönderen kuralı da eklerdim. E (%29) böyle bir bilgi isteseydi doğrudan teslim edilmezdi. Şu anda doğru teslim edilen 208 normal e-postayı korurken 12 kaçan spamı da azaltmaya çalışırdım.
+Bu değişikliğin kötü yanı, düşük skorlu spamların kaçabilmesi. Recall şu anda %80,00 ve 12 spam zaten gelen kutusuna ulaşıyor. Bu nedenle şifre, kimlik veya ödeme bilgisi isteyen ya da acil dille bağlantıya yönlendiren mesajları skoru düşük olsa bile insan kontrolüne gönderen kuralı da eklerdim. E (%29) bu özelliklerden birini taşısaydı doğrudan teslim edilmezdi. Şu anda doğru teslim edilen 208 normal e-postayı korurken 12 kaçan spamı da azaltmaya çalışırdım.
