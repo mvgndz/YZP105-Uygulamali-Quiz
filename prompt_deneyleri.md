@@ -10,13 +10,13 @@ Bu dosyada aynı üç kurgusal e-posta önce basit, sonra geliştirilmiş bir pr
 |---|---|
 | Tarih | 24 Aralık 2026 |
 | Saat (Türkiye) | Prompt 1: 16.01, Prompt 2: 16.01, Prompt 3: 16.01 |
-| Model | `claude-opus-5-6` (adı, çalıştırma kaydından alınmıştır) |
+| Model | Claude Opus 5.6 (çalıştırma kayıtlarından doğrulanmıştır) |
 | Araç | Claude Code komut satırı, başsız mod (`claude -p`) |
 | İzolasyon | Her prompt boş bir dizinde, ayrı ve kaydedilmeyen bir oturumda çalıştırıldı. Dosya erişimi ve araçlar kapalıydı. |
 | Sistem talimatı | Üç testte de aynı: "Yardımcı bir asistansın." |
 | Tekrar sayısı | Her prompt bir kez çalıştırıldı. |
 
-- **Modele verilen metin:** Yalnızca prompt ve e-postalar verildi. Quiz bilgisi veya e-postaların beklenen türü yazılmadı. Komut satırı aracı bunlara tarih ve işletim sistemi gibi genel ortam bilgilerini kendisi eklemektedir.
+- **Modele verilen metin:** Yalnızca prompt ve e-postalar verildi. Quiz bilgisi veya e-postaların beklenen türü yazılmadı. Komut satırı aracı bunlara tarih, işletim sistemi ve hesap bilgisi gibi genel ortam bilgilerini kendisi eklemektedir.
 - **Kullanılmayan ilk deneme:** Prompt 1 ve Prompt 2 önce alt ajanlarla denendi. Alt ajanın bağlamına quiz bilgilerinin de geçtiği anlaşılınca bu yanıtlar kullanılmadı ve testler yukarıdaki yöntemle yeniden yapıldı.
 - **Ham yanıtlar:** Aşağıdaki yanıtlar kırpılmadan ve değiştirilmeden eklenmiştir. Kod bloğu içinde olmaları, `**` ve `#` gibi biçim işaretlerinin de olduğu gibi görünmesi içindir.
 
@@ -87,7 +87,7 @@ E-posta 3 bilerek iki yönlü yazılmıştır. Program ve tarih bellidir, şifre
 
 ## 3. Promptlar
 
-Prompt 1 ve Prompt 2'nin altına üç e-posta, Prompt 3'ün altına yalnızca E-posta 3 eklenmiştir.
+Prompt 1 ve Prompt 2'nin altına üç e-posta, `--- E-POSTA 1 ---` gibi numaralı ayırıcı satırlarla eklenmiştir. Prompt 3'ün altına yalnızca E-posta 3, `--- E-POSTA ---` satırıyla eklenmiştir.
 
 ### Prompt 1: Basit
 
@@ -375,7 +375,7 @@ Yalnızca SPF/DKIM/DMARC hatası veya alan adının yeni olması tek başına Sp
 ### Kazanım özeti
 
 - **Karar değişmedi, dayanağı güçlendi.** Üç prompt da E-posta 3'ü kesin spam veya kesin normal saymadı. Prompt 3'ün katkısı, kararın nedenini ve nasıl sonuçlandırılacağını göstermesidir.
-- **Karar kuralı görünür oldu.** %45-%65 aralığı %50 sınırının iki yanına düşmektedir. Prompt 3 bu durumda insan kontrolü ister. Ayrıca acele ettirme ve bağlantı nedeniyle ek kural da aynı karara götürür.
+- **Karar kuralı görünür oldu.** %45-%65 aralığı, Görev 3'te seçilen Sistem 2'nin %50 sınırını iki yandan kesmektedir: Alt ucu (%45) Normal, üst ucu (%65) İnsan Kontrolü bölgesindedir. Prompt 3 bu durumda insan kontrolü ister. Ayrıca acele ettirme ve bağlantı nedeniyle ek kural da aynı karara götürür.
 - **Eksik bilgi açıkça yazıldı.** Yanıt, ödeme için "nasıl ve kime yapılacağı yazmıyor" demekte, KVKK metni gibi bilgileri de tahmin etmek yerine "metinden doğrulanamıyor" diye belirtmektedir.
 
 ### Prompt 3'ün sınırları

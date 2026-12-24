@@ -12,7 +12,7 @@ Ben en çok Precision değerinin %60,00 çıkmasına şaşırdım. Accuracy %85,
 
 Ben en çok Prompt 1'in E-posta 3 (zirve daveti) için yazdığı şu cümleyi yetersiz buldum: "İlginizi çekmiyorsa spam olarak işaretleyebilirsiniz." Bir e-postanın ilgimi çekmemesi onu spam yapmaz. Herkes böyle davranırsa gerçek duyurular da spam olarak bildirilir. Zaten 32 olan yanlış pozitif sayısını düşürmek isterken bu öneri ters yönde çalışır.
 
-Prompt 2 daha düzenliydi, ancak aynı e-postaya "%55" verip bu sayıyı açıklamadı. Benim seçtiğim Sistem 2'de insan kontrolü %50'den başladığı için skor 5 puandan biraz fazla düşseydi karar değişirdi. Ayrıca iki yanıt da 75 TL'nin kime ve nasıl ödeneceğinin yazmadığını fark etmedi. Prompt 3'te bu yüzden tek sayı yerine gerekçeli aralık istedim. Bu kez %45-%65 aralığı geldi ve ödeme bilgisindeki eksik de belirtildi.
+Prompt 2 daha düzenliydi, ancak aynı e-postaya "%55" verip bu sayıyı açıklamadı. Benim seçtiğim Sistem 2'de insan kontrolü %50'den başlıyor. Yalnızca eşiğe bakılsaydı, skorun 5 puandan biraz fazla düşmesi bu e-postayı Normal bölgesine geçirirdi. Ayrıca iki yanıt da 75 TL'nin kime ve nasıl ödeneceğinin yazmadığını fark etmedi. Prompt 3'te bu yüzden tek sayı yerine gerekçeli aralık istedim. Bu kez %45-%65 aralığı geldi ve ödeme bilgisindeki eksik de belirtildi.
 
 ## 3. İnsan kontrolünün gerekli olduğu bir durum belirleyiniz.
 
