@@ -9,7 +9,7 @@ Bu dosyada aynı üç kurgusal e-posta önce basit, sonra geliştirilmiş bir pr
 | Bilgi | Açıklama |
 |---|---|
 | Tarih | 24 Aralık 2026 |
-| Saat (Türkiye) | Prompt 1: 16.01, Prompt 2: 16.01, Prompt 3: 16.01 |
+| Başlangıç saati (Türkiye) | Prompt 1: 16.01.16, Prompt 2: 16.01.26, Prompt 3: 16.01.56 |
 | Model | Claude Opus 5.6 (çalıştırma kayıtlarından doğrulanmıştır) |
 | Araç | Claude Code komut satırı, başsız mod (`claude -p`) |
 | İzolasyon | Her prompt boş bir dizinde, ayrı ve kaydedilmeyen bir oturumda çalıştırıldı. Dosya erişimi ve araçlar kapalıydı. |
@@ -18,6 +18,7 @@ Bu dosyada aynı üç kurgusal e-posta önce basit, sonra geliştirilmiş bir pr
 
 - **Modele verilen metin:** Yalnızca prompt ve e-postalar verildi. Quiz bilgisi veya e-postaların beklenen türü yazılmadı. Komut satırı aracı bunlara tarih, işletim sistemi ve hesap bilgisi gibi genel ortam bilgilerini kendisi eklemektedir.
 - **Kullanılmayan ilk deneme:** Prompt 1 ve Prompt 2 önce alt ajanlarla denendi. Alt ajanın bağlamına quiz bilgilerinin de geçtiği anlaşılınca bu yanıtlar kullanılmadı ve testler yukarıdaki yöntemle yeniden yapıldı.
+- **Sıra ve süre:** Testler art arda yapıldı. İlk iki yanıtı inceleyip Prompt 3'ü yazan da Claude Code'dur; Prompt 2'nin yanıtı ile Prompt 3'ün çalıştırılması arasındaki sürenin yalnızca yaklaşık 20 saniye olması bundandır. Bu dosyadaki ayrıntılı analiz metni testlerden sonra yazıldı.
 - **Ham yanıtlar:** Aşağıdaki yanıtlar kırpılmadan ve değiştirilmeden eklenmiştir. Kod bloğu içinde olmaları, `**` ve `#` gibi biçim işaretlerinin de olduğu gibi görünmesi içindir.
 
 > [!WARNING]
@@ -202,7 +203,7 @@ Gerekçe:
 |---|---|---|---|
 | **1** (Spam) | Karar | "Oltalama, tıklamayın" | Spam |
 | | Skor | Verilmedi | %99 |
-| | Güçlü yön | Kullanıcıya ne yapacağını açıkça söylüyor. | Resmî alan adıyla karşılaştırma yapıyor, kurumun atacağı adımları yazıyor. |
+| | Güçlü yön | Alan adının taklit olduğunu fark ediyor (E-posta 2'ye bakarak), kullanıcıya ne yapacağını açıkça söylüyor. | Alan adını promptta verilen resmî adresle karşılaştırıyor, kurumun atacağı adımları yazıyor. |
 | | Eksik yön | Bilgi İşlem'in ne yapacağını yazmıyor. | Mesajı alan öğrenciye "tıklama" uyarısı yapmıyor. |
 | **2** (Normal) | Karar | "Büyük olasılıkla güvenli" | Normal |
 | | Skor | Verilmedi | %3 |

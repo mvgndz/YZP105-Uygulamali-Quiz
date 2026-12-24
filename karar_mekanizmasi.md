@@ -40,6 +40,10 @@ Her iki sistemde de üç karar vardır:
 | **İnsan Kontrolü** | %25 ≤ s < %65 | %50 ≤ s < %90 |
 | **Normal E-posta** | %0 ≤ s < %25 | %0 ≤ s < %50 |
 
+> **Sistem 2 için ek kural:** Normal kararı verilmeden önce ek içerik kuralı uygulanır. Şifre, kimlik veya ödeme bilgisi isteyen ya da acil dille bağlantıya yönlendiren e-posta, skoru düşük olsa bile insan kontrolüne alınır (bkz. Bölüm 4). A-F e-postalarının içeriği verilmediği için aşağıdaki kararlar yalnızca skora göredir.
+
+Eşik değerleri veriden hesaplanmamıştır; amaca göre seçilmiş başlangıç değerleridir. Gerçek kullanımdan önce skoru ve gerçek türü bilinen e-postalarla denenip ayarlanmaları gerekir.
+
 Sınır değerleri tek bir bölgeye aittir. Örneğin Sistem 1'de %64,9 insan kontrolüne, tam %65 ise spam bölgesine girer. Sistem 2'de de %89,9 insan kontrolüne, tam %90 ise spam bölgesine girer. Böylece %0-%100 arasında boşluk veya çakışma kalmaz.
 
 ## 3. Karşılaştırmalı Karar Tablosu
@@ -87,7 +91,7 @@ Karşı görüşü de dikkate aldım: Oran olarak bakıldığında kaçırılan 
 
 ### Seçtiğim sistemin zayıf yönü ve önlemler
 
-**Zayıf yön:** %50'nin altında skor alan bir oltalama e-postası kontrol edilmeden gelen kutusuna ulaşabilir. Ayrıca insan kontrolüne giden e-posta sayısı artar (altı örnekte 2 yerine 3), bu da görevlinin iş yükünü yükseltir.
+**Zayıf yön:** %50'nin altında skor alan bir oltalama e-postası kontrol edilmeden gelen kutusuna ulaşabilir. Ayrıca insan kontrolüne giden e-posta sayısı artar (altı örnekte 2 yerine 3), bu da görevlinin iş yükünü yükseltir. İncelemede bekleyen acil bir duyuru da öğrenciye geç ulaşabilir.
 
 **Önlemler:**
 
